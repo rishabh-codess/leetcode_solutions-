@@ -44,6 +44,7 @@ solving leetcode  problems
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0013-roman-to-integer) |
 ## Recursion
 |  |
