@@ -10,6 +10,7 @@ solving leetcode  problems
 | [0004-median-of-two-sorted-arrays](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0053-maximum-subarray) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -56,6 +57,7 @@ solving leetcode  problems
 | ------- |
 | [0011-container-with-most-water](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0042-trapping-rain-water) |
 | [0283-move-zeroes](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/rishabh-codess/leetcode_solutions-/tree/master/0876-middle-of-the-linked-list) |
